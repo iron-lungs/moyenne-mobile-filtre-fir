@@ -1,0 +1,24 @@
+# --- Fichiers d'origine : conservés en local, jamais publiés ---------------------
+# (motifs volontairement génériques, limités à la racine du dépôt)
+/*.pdf
+/*.mlx
+
+# --- Python ----------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# --- MATLAB ----------------------------------------------------------------------
+*.asv
+*.m~
+slprj/
+
+# --- Systèmes d'exploitation / éditeurs -------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

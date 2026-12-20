@@ -1,0 +1,16 @@
+# Versions figées pour la reproductibilité (testé avec Python 3.12).
+# Installation : pip install -r requirements.txt
+
+# Calcul et figures
+numpy==2.5.5
+matplotlib==3.11.2
+
+# Tests (scipy sert uniquement de référence indépendante dans les tests)
+scipy==1.18.1
+pytest==9.2.0
+
+# Notebook du cours
+notebook==7.7.0
+# nbconvert 7.18 dépend de turbohtml, qui doit être compilé sur certaines
+# plateformes (Windows ARM) : on reste sur la dernière version sans ce module.
+nbconvert==7.17.2
