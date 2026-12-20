@@ -144,7 +144,7 @@ Toutes les démonstrations se trouvent dans [`docs/theorie.md`](docs/theorie.md)
 Il suffit de MATLAB **R2017a ou plus récent**, sans toolbox. Clonez le dépôt :
 
 ```bash
-git clone https://github.com/iron-lungs/<nom-du-depot>.git
+git clone https://github.com/iron-lungs/moyenne-mobile-filtre-fir.git
 ```
 
 ### Python
@@ -152,8 +152,8 @@ git clone https://github.com/iron-lungs/<nom-du-depot>.git
 Python **3.10 ou plus récent** (testé avec 3.12) :
 
 ```bash
-git clone https://github.com/iron-lungs/<nom-du-depot>.git
-cd <nom-du-depot>
+git clone https://github.com/iron-lungs/moyenne-mobile-filtre-fir.git
+cd moyenne-mobile-filtre-fir
 python -m venv .venv
 # Windows :      .venv\Scripts\activate
 # macOS/Linux :  source .venv/bin/activate
